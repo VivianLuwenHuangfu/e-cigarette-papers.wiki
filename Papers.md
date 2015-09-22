@@ -21,5 +21,5 @@ http://search.proquest.com/docview/215089360/fulltextPDF?accountid=8360
 * The Influence of Three Mass Media Campaigns on Variables Related to Adolescent Cigarette Smoking: Results of a Field Experiment
 http://ajph.aphapublications.org/doi/pdf/10.2105/AJPH.81.5.597
 * The collective dynamics of smoking in a large social network
-http://zp9vv3zm2k.scholar.serialssolutions.com/?https://arxiv.org/submit/1358727/view
+https://arxiv.org/submit/1358727/view
 
