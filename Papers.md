@@ -1,6 +1,7 @@
 * Youth Access, Creation, and Content of Smokeless Tobacco (“Dip”) Videos in Social Media
 https://arxiv.org/submit/1358699/view
 https://onedrive.live.com/view.aspx?cid=1c781ca1841e141b&page=view&resid=1C781CA1841E141B!36014&parId=1C781CA1841E141B!36013&app=WordPdf&wacqt=undefined
+https://app.box.com/files/0/f/0/1/f_38117479950
 * Tobacco control advocacy in the age of social media: using Facebook, Twitter and Change
 http://tobaccocontrol.bmj.com.ezproxy1.library.arizona.edu/content/22/3/210.full.pdf+html
 * Exploring differences in smokers’ perceptions of the effectiveness of cessation media messages
