@@ -4,3 +4,21 @@ https://arxiv.org/submit/1358699/view
 http://tobaccocontrol.bmj.com.ezproxy1.library.arizona.edu/content/22/3/210.full.pdf+html
 * Exploring differences in smokers’ perceptions of the effectiveness of cessation media messages
 http://tobaccocontrol.bmj.com.ezproxy1.library.arizona.edu/content/20/1/26.full.pdf+html
+* Applying linguistic methods to understanding smoking-related conversations on Twitter
+http://tobaccocontrol.bmj.com.ezproxy1.library.arizona.edu/content/24/2/136.full.pdf+html
+* Chilean news media coverage of proposed regulations on tobacco use in national entertainment media, May 2011–February 2013
+http://tobaccocontrol.bmj.com.ezproxy1.library.arizona.edu/content/24/5/521.full.pdf+html
+* The social context of smoking cessation in China: an exploratory interview study
+http://tobaccocontrol.bmj.com.ezproxy1.library.arizona.edu/content/21/1/57.full.pdf+html
+* Tobacco-Prevention Messages Online: Social Marketing via the Web
+http://www.tandfonline.com.ezproxy1.library.arizona.edu/doi/pdf/10.1207/s15327027hc1802_5
+* A Computer Simulation Model of Mass Media Interventions Directed at Tobacco Use
+https://arxiv.org/submit/1358716/view
+* Key health themes and reporting of numerical cigarette–waterpipe equivalence in online news articles reporting on waterpipe tobacco smoking: a content analysis
+http://tobaccocontrol.bmj.com.ezproxy1.library.arizona.edu/content/24/1/43.full.pdf+html
+* Effect of Increased Social Unacceptability of Cigarette Smoking on Reduction in Cigarette Consumption
+http://search.proquest.com/docview/215089360/fulltextPDF?accountid=8360
+* The Influence of Three Mass Media Campaigns on Variables Related to Adolescent Cigarette Smoking: Results of a Field Experiment
+http://ajph.aphapublications.org/doi/pdf/10.2105/AJPH.81.5.597
+* The collective dynamics of smoking in a large social network
+http://zp9vv3zm2k.scholar.serialssolutions.com/?sid=google&auinit=NA&aulast=Christakis&atitle=The+collective+dynamics+of+smoking+in+a+large+social+network&id=doi:10.1056/NEJMsa0706154&title=New+England&volume=358&issue=21&date=2008&spage=2249&issn=0028-4793
