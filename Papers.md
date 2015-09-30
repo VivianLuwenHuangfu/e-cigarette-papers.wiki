@@ -1,3 +1,5 @@
+* Does Vaping in E-Cigarette Advertisements Affect Tobacco Smoking Urge, Intentions, and Perceptions in Daily, Intermittent, and Former Smokers?
+* http://zp9vv3zm2k.search.serialssolutions.com/?ctx_ver=Z39.88-2004&ctx_enc=info%3Aofi%2Fenc%3AUTF-8&rfr_id=info:sid/summon.serialssolutions.com&rft_val_fmt=info:ofi/fmt:kev:mtx:journal&rft.genre=article&rft.atitle=Does+Vaping+in+E-Cigarette+Advertisements+Affect+Tobacco+Smoking+Urge%2C+Intentions%2C+and+Perceptions+in+Daily%2C+Intermittent%2C+and+Former+Smokers%3F&rft.jtitle=Health+Communication&rft.au=Maloney%2C+Erin+K&rft.au=Cappella%2C+Joseph+N&rft.date=2015-03-11&rft.issn=1041-0236&rft.eissn=1532-7027&rft.spage=1&rft.epage=10&rft_id=info:doi/10.1080%2F10410236.2014.993496&rft.externalDBID=n%2Fa&rft.externalDocID=10_1080_10410236_2014_993496&paramdict=en-US
 * Risk Factors for Exclusive E-Cigarette Use and Dual E-Cigarette Use and Tobacco Use in Adolescents
 * http://pediatrics.aappublications.org.ezproxy1.library.arizona.edu/content/135/1/e43
 * Social Media Meets Population Health: A Sentiment And Demographic Analysis of Tobacco and E-Cigarette Use Across The “Twittersphere”
