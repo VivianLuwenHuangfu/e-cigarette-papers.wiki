@@ -1,3 +1,5 @@
+* Tobacco and e-cigarette products initiate Kupffer cell inflammatory responses
+* http://ac.els-cdn.com.ezproxy1.library.arizona.edu/S0161589015004137/1-s2.0-S0161589015004137-main.pdf?_tid=335d2b04-6706-11e5-8ee5-00000aacb362&acdnat=1443571383_d6b83fa68b02e044f27b7b4c0e11e65d
 * Youth Access, Creation, and Content of Smokeless Tobacco (“Dip”) Videos in Social Media
 https://arxiv.org/submit/1358699/view
 https://onedrive.live.com/view.aspx?cid=1c781ca1841e141b&page=view&resid=1C781CA1841E141B!36014&parId=1C781CA1841E141B!36013&app=WordPdf&wacqt=undefined
