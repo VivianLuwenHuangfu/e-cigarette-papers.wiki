@@ -1,3 +1,7 @@
+* Social Media Meets Population Health: A Sentiment And Demographic Analysis of Tobacco and E-Cigarette Use Across The “Twittersphere”
+* http://zp9vv3zm2k.search.serialssolutions.com/?ctx_ver=Z39.88-2004&ctx_enc=info%3Aofi%2Fenc%3AUTF-8&rfr_id=info:sid/summon.serialssolutions.com&rft_val_fmt=info:ofi/fmt:kev:mtx:journal&rft.genre=article&rft.atitle=Social+Media+Meets+Population+Health%3A+A+Sentiment+And+Demographic+Analysis+of+Tobacco+and+E-Cigarette+Use+Across+The+%E2%80%9CTwittersphere%E2%80%9D&rft.jtitle=Value+in+Health&rft.au=Clark%2C+E.M&rft.au=Jones%2C+C&rft.au=Gaalema%2C+D&rft.au=White%2C+T.J&rft.date=2014-11-01&rft.issn=1098-3015&rft.eissn=1524-4733&rft.volume=17&rft.issue=7&rft.spage=A603&rft_id=info:doi/10.1016%2Fj.jval.2014.08.2093&rft.externalDBID=n%2Fa&rft.externalDocID=10_1016_j_jval_2014_08_2093&paramdict=en-US
+* Tobacco on the web: surveillance and characterisation of online tobacco and e-cigarette advertising
+* http://tobaccocontrol.bmj.com.ezproxy1.library.arizona.edu/content/24/4/341.full
 * Tobacco and e-cigarette products initiate Kupffer cell inflammatory responses
 * http://ac.els-cdn.com.ezproxy1.library.arizona.edu/S0161589015004137/1-s2.0-S0161589015004137-main.pdf?_tid=335d2b04-6706-11e5-8ee5-00000aacb362&acdnat=1443571383_d6b83fa68b02e044f27b7b4c0e11e65d
 * Youth Access, Creation, and Content of Smokeless Tobacco (“Dip”) Videos in Social Media
