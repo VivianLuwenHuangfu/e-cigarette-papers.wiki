@@ -1,3 +1,4 @@
+* https://www.e-cigarette-forum.com/forum/
 * Why e-cigarettes are dividing the public health community
 * http://zp9vv3zm2k.ssscom.ezproxy1.library.arizona.edu/?ctx_ver=Z39.88-2004&ctx_enc=info%3Aofi%2Fenc%3AUTF-8&rfr_id=info:sid/summon.serialssolutions.com&rft_val_fmt=info:ofi/fmt:kev:mtx:journal&rft.genre=article&rft.atitle=TOBACCO+Why+e-cigarettes+are+dividing+the+public+health+community&rft.jtitle=BMJ-BRITISH+MEDICAL+JOURNAL&rft.au=Gornall%2C+J&rft.date=2015-06-24&rft.pub=BMJ+PUBLISHING+GROUP&rft.issn=1756-1833&rft.eissn=1756-1833&rft.volume=350&rft_id=info:doi/10.1136%2Fbmj.h3317&rft.externalDBID=n%2Fa&rft.externalDocID=000357160000009&paramdict=en-US
 * E-cigarette use and relations to tobacco and alcohol use among adolescents
